@@ -1,0 +1,5 @@
+# RANA OSINT - Python dependencies
+aiohttp
+rich
+dnspython
+Pillow
