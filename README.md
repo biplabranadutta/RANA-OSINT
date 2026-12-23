@@ -93,7 +93,7 @@ pip install rich aiohttp dnspython pillow
 
 Run the application:
 
-python RANA.py
+python rana-intel.py
 
 Follow the interactive terminal menu to select an intelligence module.
 
